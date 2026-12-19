@@ -6,7 +6,7 @@
   <a href="https://github.com/LuisFelipeSantos?tab=repositories"><img alt="Repositórios" src="https://img.shields.io/badge/Reposit%C3%B3rios-0F766E?style=for-the-badge"></a>
 </p>
 
-Trabalho com QA e análise de sistemas. Gosto de entender as regras de negócio e pensar em cenários que podem passar despercebidos. No meu projeto de finanças, por exemplo, uma pergunta que vale testar é **o que acontece com os meses anteriores quando altero uma despesa recorrente?**
+Sou formado em **Sistemas de Informação pela UNINASSAU** e curso pós-graduação em **Segurança da Informação**. Atuo como **Analista de Sistemas e QA** e também desenvolvo sistemas como freelancer.
 
 ## Tecnologias que uso nos meus projetos
 
