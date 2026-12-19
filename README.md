@@ -6,7 +6,7 @@
   <a href="https://github.com/LuisFelipeSantos?tab=repositories"><img alt="Repositórios" src="https://img.shields.io/badge/Reposit%C3%B3rios-0F766E?style=for-the-badge"></a>
 </p>
 
-Sou formado em **Sistemas de Informação pela UNINASSAU** e curso pós-graduação em **Segurança da Informação**. Atuo como **Analista de Sistemas e QA** e também desenvolvo sistemas como freelancer.
+Sou formado em **Sistemas de Informação** e curso pós-graduação em **Segurança da Informação**. Atuo como **Analista de Sistemas e QA** e também como desenvolvedor de sistemas freelancer.
 
 ## Tecnologias que uso nos meus projetos
 
